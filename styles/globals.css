@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import '@flaticon/flaticon-uicons/css/all/all.css';
+
+
+ /* navbar styles** */
+ /* NAVBAR DEC */
+.navbar ul {
+  list-style: none;
+  @apply uppercase;
+}
+
+.navbar ul li {
+  position: relative;
+  float: left;
+  @apply text-xl ;
+}
+.navbar ul li a {
+  font-size: 16px;
+  padding: 10px;
+  display: block;
+}
+.navbar ul li a:hover {
+  @apply text-orange-400;
+}
+
+.navbar ul li ul {
+  position: absolute;
+  top:61px;
+  left: 0;
+  width: 200px;
+  display: none;
+  @apply bg-orange-400 text-white divide-y font-bold shadow-lg;
+  padding:10px 0px 0px 0px;
+}
+
+.navbar ul li ul li a {
+  padding: 6px;
+}
+
+.navbar ul li ul li {
+  width: 100%; 
+}
+
+.navbar ul li > ul {
+  display: none;
+}
+
+.navbar ul li:focus-within > ul {
+  display: block;
+}
+
+.navbar ul li:focus-within > a {
+  @apply text-gray-400;
+}
+
+.navbar ul li > a {
+  cursor: pointer;
+}
+.nav_btn{
+  @apply hover:text-orange-400 hover:cursor-pointer;
+}
+
+/* small screen styles */
+.ul-links{
+  @apply flex flex-col items-center justify-center gap-4;
+  padding: 5px;
+}
+.ul-links h1{
+  @apply w-full text-start text-xl text-black hover:text-orange-400 hover:cursor-pointer;
+}
+
+
+/* Mainbody style** */
+._top_carousel-section {
+  @apply bg-cover bg-center;
+  background-image: url('/assets/images/tvet-image3.jpg'); 
+ /* Ensures the section has a minimum height on small screens */
+}
+
+
+/* Advertising section */
